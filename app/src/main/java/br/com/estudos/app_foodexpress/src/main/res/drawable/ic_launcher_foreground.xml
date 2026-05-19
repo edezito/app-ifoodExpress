@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Burger emoji style icon in white -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28 C38,28 25,38 25,50 C25,55 27,60 31,64 L31,72 C31,74 33,76 35,76 L73,76 C75,76 77,74 77,72 L77,64 C81,60 83,55 83,50 C83,38 70,28 54,28 Z"/>
+    <path
+        android:fillColor="#EA1D2C"
+        android:pathData="M31,66 L77,66 L77,72 L31,72 Z"/>
+    <path
+        android:fillColor="#2B1A1A"
+        android:pathData="M35,56 L73,56 C74,56 74,58 73,58 L35,58 C34,58 34,56 35,56 Z"/>
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M35,62 L73,62 C74,62 74,64 73,64 L35,64 C34,64 34,62 35,62 Z"/>
+
+</vector>

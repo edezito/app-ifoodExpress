@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <!-- Login -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.foodexpress.ui.login.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+
+        <action
+            android:id="@+id/action_loginFragment_to_historicoPedidosFragment"
+            app:destination="@id/historicoPedidosFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+
+    </fragment>
+
+    <!-- Histórico de Pedidos -->
+    <fragment
+        android:id="@+id/historicoPedidosFragment"
+        android:name="com.foodexpress.ui.historico.HistoricoPedidosFragment"
+        android:label="Meus Pedidos"
+        tools:layout="@layout/fragment_historico_pedidos">
+
+        <argument
+            android:name="clienteId"
+            app:argType="string"
+            android:defaultValue="" />
+
+        <argument
+            android:name="clienteNome"
+            app:argType="string"
+            android:defaultValue="" />
+
+        <action
+            android:id="@+id/action_historicoPedidosFragment_to_acompanhamentoFragment"
+            app:destination="@id/acompanhamentoFragment" />
+
+        <action
+            android:id="@+id/action_historicoPedidosFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/historicoPedidosFragment"
+            app:popUpToInclusive="true" />
+
+    </fragment>
+
+    <!-- Acompanhamento do Pedido -->
+    <fragment
+        android:id="@+id/acompanhamentoFragment"
+        android:name="com.foodexpress.ui.acompanhamento.AcompanhamentoFragment"
+        android:label="Acompanhar Pedido"
+        tools:layout="@layout/fragment_acompanhamento">
+
+        <argument
+            android:name="pedidoId"
+            app:argType="string" />
+
+    </fragment>
+
+</navigation>
